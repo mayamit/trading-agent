@@ -1,0 +1,10 @@
+{
+  "trading_day": "2026-12-02",
+  "picks": [
+    {"symbol": "COHR", "thesis": "Mixed MA set with price just above 20d; fresh Dec 1 AI-infrastructure initiative (with Amkor) is the strongest sector catalyst on the scan.", "conviction": "medium", "thesis_type": "news+ma", "signal_source": "Coherent/Amkor $500B US AI infrastructure initiative (12/01)"},
+    {"symbol": "CRDO", "thesis": "Fiscal Q2 beat with Q3 revenue guidance of $645-655M, but price is well below both MAs, so the earnings catalyst is not yet confirmed by the tape.", "conviction": "low", "thesis_type": "earnings", "signal_source": "Credo FQ2 2027 results and Q3 guide (12/01)"},
+    {"symbol": "TSM", "thesis": "Bearish MA stack but fresh AI-infrastructure partnership news (NVIDIA co-initiative) on 12/01; a reversal candidate, not a trend trade.", "conviction": "low", "thesis_type": "news_catalyst", "signal_source": "TSMC joins NVIDIA $500B US AI infrastructure expansion (12/01)"},
+    {"symbol": "AVGO", "thesis": "Bearish MAs, price below both; Morgan Stanley naming AVGO top semi pick (11/30) is a fresh analyst call, but per lessons it needs technical confirmation.", "conviction": "low", "thesis_type": "news_catalyst", "signal_source": "Morgan Stanley top semiconductor pick (11/30)"},
+    {"symbol": "MTSI", "thesis": "Mixed MA signal (price straddles 20d, below 50d); the only catalyst is an award dated 11/16, which is older than 7 days and discounted.", "conviction": "low", "thesis_type": "other", "signal_source": "MACOM 2026 Manufacturer of the Year award (11/16, stale)"}
+  ]
+}
