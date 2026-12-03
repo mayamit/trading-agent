@@ -1,0 +1,10 @@
+{
+  "trading_day": "2026-12-03",
+  "picks": [
+    {"symbol": "COHR", "thesis": "Only name with price holding just above its 20d MA (215.77 vs 212.86) plus a fresh sector-scale AI infrastructure catalyst; 50d (255) still overhead, so low-conviction reclaim only.", "conviction": "medium", "thesis_type": "news+ma", "signal_source": "Coherent/Amkor $500B US AI infrastructure initiative (12/01)"},
+    {"symbol": "MTSI", "thesis": "Mixed MA with price just above 20d (231.14 vs 229.64) but 50d (262) overhead and the only headline is a stale award; weak thesis, watch-only unless live price confirms a close above the 20d.", "conviction": "low", "thesis_type": "other", "signal_source": "MACOM 2026 Manufacturer of the Year award (11/16, stale)"},
+    {"symbol": "TSM", "thesis": "Sector-relevant optical/AI packaging milestone on TSMC's COUPE platform, but price is below both MAs (363 vs 389/421) so the news has not yet translated into trend.", "conviction": "low", "thesis_type": "news_catalyst", "signal_source": "Ayar Labs/MediaTek optical engine tape-out on TSMC COUPE (12/03)"},
+    {"symbol": "VECO", "thesis": "Concrete commercial milestone (first LSA system shipped to a 3D NAND customer), but bearish MA stack with price below 20d and 50d.", "conviction": "low", "thesis_type": "news_catalyst", "signal_source": "Veeco first Laser Spike Annealing shipment (12/01)"},
+    {"symbol": "AVGO", "thesis": "Large-cap AI name with a fresh headline, but the headline is a minor regional distributor appointment and price sits below both MAs (313 vs 332/342).", "conviction": "low", "thesis_type": "news_catalyst", "signal_source": "Infomina exclusive Broadcom software distributor, APAC (12/03)"}
+  ]
+}
