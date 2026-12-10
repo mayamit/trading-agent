@@ -1,0 +1,3 @@
+2026-12-10T04:50:43Z [INFO] [setup/start] setup starting routine=trading et_date=2026-12-09
+2026-12-10T04:50:43Z [INFO] [setup/env] env validated alpaca_base=https://paper-api.alpaca.markets sendgrid_present=false
+2026-12-10T04:50:43Z [INFO] [setup/ready] setup complete runlog=/home/runner/work/trading-agent/trading-agent/journal/runlog/2026-12-09-trading.log marker=journal/.current-routine
