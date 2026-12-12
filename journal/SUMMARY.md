@@ -1,18 +1,12 @@
 # Journal Summary
 
-_Generated 2026-12-11 10:14 from 7 of 160 entries (2026-12-03 → 2026-12-11)_
+_Generated 2026-12-12 10:31 from 7 of 161 entries (2026-12-04 → 2026-12-12)_
 
-## Latest Portfolio Status _(from 2026-12-11)_
+## Latest Portfolio Status _(from 2026-12-12)_
 
 _not recorded_
 
 ## Recent Trades (last 7 days)
-
-### 2026-12-03
-No orders placed. All five top5 picks were HOLD (see Trading Session above).
-
-| Time | Symbol | Action | Qty | Price | Reasoning |
-|------|--------|--------|-----|-------|-----------|
 
 ### 2026-12-10
 None.
@@ -39,3 +33,8 @@ Additional notes for this session:
 - This EOD run fired at 05:14 ET on 2026-12-11, before the 09:30 ET open, so there was no 12/11 session to reflect on. No trades, no research, no top-5, and no stop checks ran. This is a pre-open placeholder, not a performance judgment.
 - Closing state re-checked at 05:14 ET: cash $86,292.11, equity $86,292.11, 0 positions. No drift from the last known snapshot, and the account has been flat since 12/07.
 - Watch next session: the real 12/11 EOD should be run after 16:15 ET on 12/11 and should replace this placeholder. Confirm the 9:45 ET research trigger produces `journal/top5/2026-12-11.json` before the 10:00 ET trading window. The EOD routine's date logic is the same scheduler fault already in `journal/lessons.md` (2026-12-02, 2026-12-08), so no new lesson is recorded.
+
+### 2026-12-12
+- 2026-12-12 is a Saturday, so there was no trading session and nothing to grade. The account is flat: cash $86,292.11, equity $86,292.11, 0 positions, matching the last snapshot, with no drift.
+- Not a performance day. No research, top-5, orders, or stop checks ran, and none were due. The 12/11 Friday session was also skipped (pre-open research run, no top5), so the account has not traded since 12/07.
+- Watch Monday 2026-12-14: confirm the 9:45 ET research run produces `journal/top5/2026-12-14.json` before the 10:00 ET trading window. Also make sure the EOD target date is a completed session, not a weekend or pre-open date. This is the same scheduler fault already recorded in lessons 2026-12-02, 2026-12-08 and 2026-11-25, so no new lesson is added.
