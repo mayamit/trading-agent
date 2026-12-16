@@ -1,0 +1,6 @@
+2026-12-16T09:11:09Z [INFO] [setup/start] setup starting routine=eod et_date=2026-12-16
+2026-12-16T09:11:09Z [INFO] [setup/env] env validated alpaca_base=https://paper-api.alpaca.markets sendgrid_present=true
+2026-12-16T09:11:09Z [INFO] [setup/ready] setup complete runlog=/home/runner/work/trading-agent/trading-agent/journal/runlog/2026-12-16-eod.log marker=journal/.current-routine
+2026-12-16T09:11:24Z [INFO] [research/account] fetched account http_status=200 cash=86292.11 portfolio_value=86292.11
+2026-12-16T09:11:24Z [INFO] [research/positions] fetched positions http_status=200 n_positions=0
+2026-12-16T09:11:39Z [INFO] [finalize/start] finalizing routine=eod et_date=2026-12-16
