@@ -1,0 +1,10 @@
+{
+  "trading_day": "2026-12-16",
+  "picks": [
+    {"symbol": "AVGO", "thesis": "Closed above both 20d (327.59) and 50d (334.22) at 349.88 on 12/15, with Bernstein naming it top sector pick that day.", "conviction": "medium", "thesis_type": "news+ma", "signal_source": "Bernstein top chip pick (12/15)"},
+    {"symbol": "COHR", "thesis": "Reclaimed both MAs (close 251.09 vs 20d 232.50, 50d 236.36) with Piper Sandler Buy initiation PT $330 on 12/15.", "conviction": "medium", "thesis_type": "news+ma", "signal_source": "Piper Sandler initiation, Buy, PT $330 (12/15)"},
+    {"symbol": "MRVL", "thesis": "Fresh FY28 revenue outlook raise to over $22B (12/16), but close 149.28 still below 50d 186.37 and carries Lumentum acquisition overhang.", "conviction": "low", "thesis_type": "news+ma", "signal_source": "FY28 revenue guidance raise (12/16)"},
+    {"symbol": "CSCO", "thesis": "Close 118.43 above both MAs (20d 104.95, 50d 105.87), but catalyst is a research consortium, not an earnings or analyst event.", "conviction": "low", "thesis_type": "other", "signal_source": "AI research consortium announcement (12/15)"},
+    {"symbol": "FN", "thesis": "Close 326.50 above 20d 321.65 but below 50d 351.11; Barclays Buy PT $496 is 6 days old and only weakly supports entry.", "conviction": "low", "thesis_type": "news+ma", "signal_source": "Barclays Buy maintained, PT $496 (12/10)"}
+  ]
+}
