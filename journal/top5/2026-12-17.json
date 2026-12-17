@@ -1,0 +1,10 @@
+{
+  "trading_day": "2026-12-17",
+  "picks": [
+    {"symbol": "ANET", "thesis": "Only top-tier name above both 20d and 50d MAs with a fresh AI-infrastructure endorsement; trend reclaim plus UBS top-pick call.", "conviction": "medium", "thesis_type": "news+ma", "signal_source": "UBS top pick for AI infrastructure, PT $243.80 (12/17)"},
+    {"symbol": "COHR", "thesis": "Price reclaimed 20d MA on a fresh Buy initiation; still below 50d, so trend is unconfirmed.", "conviction": "medium", "thesis_type": "news+ma", "signal_source": "Piper Sandler initiation Buy, PT $330 (12/15)"},
+    {"symbol": "CSCO", "thesis": "Mixed signal with price above both MAs; news is a third-party partner tool, not a Cisco catalyst, so the case rests on trend alone.", "conviction": "low", "thesis_type": "ma_crossover", "signal_source": "MA trend (close above 20d and 50d); news weak"},
+    {"symbol": "KEYS", "thesis": "Price sits just above 20d but 50d is about 10% higher; news is a conference showcase with no earnings or contract catalyst.", "conviction": "low", "thesis_type": "ma_crossover", "signal_source": "MA at 20d; CES 2027 showcase (weak news)"},
+    {"symbol": "CIEN", "thesis": "Price at 20d, well below 50d; market-share report is supportive but not a tradeable catalyst on its own.", "conviction": "low", "thesis_type": "other", "signal_source": "Dell'Oro DCI market-share report (12/16)"}
+  ]
+}
