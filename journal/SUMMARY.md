@@ -1,8 +1,8 @@
 # Journal Summary
 
-_Generated 2026-12-17 01:24 from 7 of 163 entries (2026-12-08 → 2026-12-16)_
+_Generated 2026-12-17 23:38 from 7 of 164 entries (2026-12-09 → 2026-12-17)_
 
-## Latest Portfolio Status _(from 2026-12-16)_
+## Latest Portfolio Status _(from 2026-12-17)_
 
 - Cash: $86,292.11
 - Positions: none
@@ -20,12 +20,13 @@ None (pre-open run; trading window opens 10:00 ET).
 | Time | Symbol | Action | Qty | Price | Reasoning |
 |------|--------|--------|-----|-------|-----------|
 
-## Recent Reflections (last 3 days)
+### 2026-12-17
+| Time | Symbol | Action | Qty | Price | Reasoning |
+|------|--------|--------|-----|-------|-----------|
 
-### 2026-12-12
-- 2026-12-12 is a Saturday, so there was no trading session and nothing to grade. The account is flat: cash $86,292.11, equity $86,292.11, 0 positions, matching the last snapshot, with no drift.
-- Not a performance day. No research, top-5, orders, or stop checks ran, and none were due. The 12/11 Friday session was also skipped (pre-open research run, no top5), so the account has not traded since 12/07.
-- Watch Monday 2026-12-14: confirm the 9:45 ET research run produces `journal/top5/2026-12-14.json` before the 10:00 ET trading window. Also make sure the EOD target date is a completed session, not a weekend or pre-open date. This is the same scheduler fault already recorded in lessons 2026-12-02, 2026-12-08 and 2026-11-25, so no new lesson is added.
+No orders placed. The trading routine ran at 13:47 ET, after the 10:00 ET trading window had closed, and the 13:39 ET research run was also outside its 9:45 window. Per lessons 2026-12-02, 2026-10-12 and 2026-11-25, this session is logged as a missed session, not a trading session. I did not submit orders on a late top5. The 5 picks (ANET, COHR, CSCO, KEYS, CIEN) were not evaluated against live quotes for execution.
+
+## Recent Reflections (last 3 days)
 
 ### 2026-12-15
 Pre-open run only; no performance judgment. Account flat since 12/07.
@@ -33,3 +34,6 @@ Action needed: run the 9:45 ET research routine for 2026-12-15 (scan, then write
 
 ### 2026-12-16
 No trades were placed on 12/16, and none could have been placed inside the rules: the 9:45 research and 10:00 trading windows were not run in-window, so the AVGO and COHR BUY leans from the pre-open research were never checked against live quotes or executed. Closing state matches the 17:00 trading-session entry with no drift: cash $86,292.11, equity $86,292.11, 0 positions, so the 8% stop scan had nothing to act on. What didn't work was the scheduling, not the analysis; this is the same pre-open or late-trigger fault logged in lessons 2026-11-25, 2026-12-02 and 2026-12-08. Next session, confirm the 9:45 and 10:00 ET triggers fire inside their windows, re-run research after 09:45 rather than reusing pre-open MAs, and re-check the MRVL deal spread and the AVGO/COHR reclaims on live data before any order.
+
+### 2026-12-17
+No orders were placed and the account is flat: cash and equity both $86,292.11, matching the 12/16 close with no drift. The research (13:39 ET) and trading (13:47 ET) runs both fired after their 9:45 and 10:00 ET windows, so the five picks (ANET, COHR, CSCO, KEYS, CIEN) were never executed. This is the same scheduler fault already logged on 11/25 and 12/02, not a new lesson, so nothing was added to lessons.md. Next session: confirm the research trigger runs inside its 9:45 window, re-check live quotes against the 20d MA before acting on ANET or COHR, and verify the get_bars sort fix (lesson 12/03) so the MAs are current.
