@@ -1,0 +1,10 @@
+{
+  "trading_day": "2026-12-30",
+  "picks": [
+    {"symbol": "AVGO", "thesis": "Above both MAs (393.6 vs 20d 361.7, 50d 341.9) with a fresh Frore liquid-cooling partnership for AI XPUs; partnership is a modest catalyst, so conviction is medium.", "conviction": "medium", "thesis_type": "news+ma", "signal_source": "Broadcom x Frore Systems AI XPU cooling partnership (12/29)"},
+    {"symbol": "TSM", "thesis": "Fresh capex news (reported ~25% boost to 2027 capital outlays) supports the AI-semis demand read, but price is below both MAs (341.5 vs 20d 345.1, 50d 371.5), so the trend is mixed.", "conviction": "medium", "thesis_type": "news_catalyst", "signal_source": "TSMC reported 25% 2027 capex increase (12/30)"},
+    {"symbol": "ANET", "thesis": "Strongest MA trend on the list (233.2 vs 20d 210.3, 50d 192.4); news is weak (a director's routine sale), so this rests on the technical trend alone.", "conviction": "medium", "thesis_type": "ma_crossover", "signal_source": "MA trend only; director sale is noise"},
+    {"symbol": "CSCO", "thesis": "Bullish MA stack (136.9 vs 20d 122.3, 50d 109.3) with no real news catalyst; technicals only.", "conviction": "low", "thesis_type": "ma_crossover", "signal_source": "MA trend only; news is non-material"},
+    {"symbol": "LASR", "thesis": "Concrete contract-type news (design agent for Joint Laser Weapon System, 12/24) with price just below its 20d (40.0 vs 41.1) and above its 50d (39.0); mixed trend, low conviction.", "conviction": "low", "thesis_type": "news_catalyst", "signal_source": "nLIGHT engaged as JLWS design agent (NSWC PHD)"}
+  ]
+}
