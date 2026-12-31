@@ -1,0 +1,10 @@
+{
+  "trading_day": "2026-12-31",
+  "picks": [
+    {"symbol": "AVGO", "thesis": "Above 20d and 50d MAs (desc-verified) with Frore liquid-cooling partnership for AI XPUs as fresh product catalyst; not extended.", "conviction": "medium", "thesis_type": "news+ma", "signal_source": "Frore Systems LiquidJet cooling partnership (12/29)"},
+    {"symbol": "LASR", "thesis": "Reclaimed 50d (39.08) but still below 20d (41.10); JLWS design-agent role is a government program catalyst but small-cap and unconfirmed.", "conviction": "low", "thesis_type": "news_catalyst", "signal_source": "nLIGHT JLWS design agent engagement (12/24)"},
+    {"symbol": "COHR", "thesis": "Above 50d (232.36) but below 20d (254.94); $45M Vietnam manufacturing investment is modest, and a 20d reclaim is still needed.", "conviction": "low", "thesis_type": "news+ma", "signal_source": "II-VI Vietnam $45M facility (12/28)"},
+    {"symbol": "CSCO", "thesis": "Above both MAs but ~8% over 20d; news is non-catalytic, so this is trend-only with extension risk.", "conviction": "low", "thesis_type": "ma_crossover", "signal_source": "Desc-verified MA trend (no real news catalyst)"},
+    {"symbol": "ANET", "thesis": "Above both MAs but ~8% over 20d; only a director sale (12/21) as news, so this is trend-only with extension risk.", "conviction": "low", "thesis_type": "ma_crossover", "signal_source": "Desc-verified MA trend (insider sale is not bullish catalyst)"}
+  ]
+}
